@@ -1,0 +1,224 @@
+{
+    "id": "3f06ca97-d9cd-4929-b3f1-10ad9208a570",
+    "remark": "Job failed as encountered a Test level failure",
+    "created_at": "2026-05-10T09:26:16Z",
+    "update_at": "2026-05-10T09:29:48Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "2026-05-10T09:26:26Z",
+    "end_time": "2026-05-10T09:29:48Z",
+    "summary": {
+        "total_time": 202000000000,
+        "execution_time": 202000000000,
+        "total_tasks": 2,
+        "build_time_consumed": 371000000000,
+        "jobTestExecutionTime": "3m1s",
+        "failed_tasks": 2,
+        "total_stage_info": {
+            "prerun": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 2
+            },
+            "scenario": {
+                "StageFailedPercent": 100,
+                "StagePassPercent": 0,
+                "TotalStage": 8
+            },
+            "test_discovery": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 2
+            }
+        },
+        "status": "failed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=3f06ca97-d9cd-4929-b3f1-10ad9208a570"
+    },
+    "tasks": [
+        {
+            "id": "HYPL-3126332-1778405184797149072NGA",
+            "os": "linux",
+            "status": "failed",
+            "remark": "Job failed as encountered a Test level failure",
+            "debug": false,
+            "created_at": "2026-05-10T09:26:24Z",
+            "update_at": "2026-05-10T09:29:48Z",
+            "start_time": "2026-05-10T09:26:26Z",
+            "end_time": "2026-05-10T09:29:48Z",
+            "group_number": 1,
+            "stages": [
+                {
+                    "id": "bef31f2d-f1c4-40d5-b092-517334f60600",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-05-10T09:26:27Z",
+                    "started_at": "2026-05-10T09:26:27Z",
+                    "updated_at": "2026-05-10T09:26:46Z",
+                    "order": 1,
+                    "task_number": 1
+                },
+                {
+                    "id": "5d16ce64-f220-4d8b-bebb-a57fdb9d9021",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-05-10T09:26:46Z",
+                    "started_at": "2026-05-10T09:26:46Z",
+                    "updated_at": "2026-05-10T09:26:47Z",
+                    "order": 2,
+                    "task_number": 1
+                },
+                {
+                    "id": "e96ceb16-db39-4351-bf82-9899e9cdf5a4",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "Listing tests:",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-05-10T09:26:48Z",
+                    "started_at": "2026-05-10T09:26:49Z",
+                    "updated_at": "2026-05-10T09:27:43Z",
+                    "order": 3,
+                    "task_number": 1
+                },
+                {
+                    "id": "dc9611c2-8368-442a-950d-1d83b068f8dd",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Chrome-Windows] › example.spec.ts:26:7 › Playwright 102 Assignment - TestMu AI Playground › Drag \u0026 Drop Sliders",
+                    "iteration": 0,
+                    "link": "command.2.0.log",
+                    "created_at": "2026-05-10T09:26:48Z",
+                    "started_at": "2026-05-10T09:27:43Z",
+                    "updated_at": "2026-05-10T09:28:26Z",
+                    "order": 4,
+                    "task_number": 1
+                },
+                {
+                    "id": "6f2758a8-d857-4364-b84c-a4643f9c6cfe",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Firefox-Linux] › example.spec.ts:5:7 › Playwright 102 Assignment - TestMu AI Playground › Simple Form Demo Validation",
+                    "iteration": 0,
+                    "link": "command.3.0.log",
+                    "created_at": "2026-05-10T09:26:48Z",
+                    "started_at": "2026-05-10T09:28:26Z",
+                    "updated_at": "2026-05-10T09:29:09Z",
+                    "order": 5,
+                    "task_number": 1
+                },
+                {
+                    "id": "b4fbee48-bec4-4c12-8844-5d5947855e25",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Firefox-Linux] › example.spec.ts:55:7 › Playwright 102 Assignment - TestMu AI Playground › Form Validation and Submit",
+                    "iteration": 0,
+                    "link": "command.4.0.log",
+                    "created_at": "2026-05-10T09:26:48Z",
+                    "started_at": "2026-05-10T09:29:09Z",
+                    "updated_at": "2026-05-10T09:29:48Z",
+                    "order": 6,
+                    "task_number": 1
+                }
+            ]
+        },
+        {
+            "id": "HYPL-3126332-1778405184800972419CTO",
+            "os": "linux",
+            "status": "failed",
+            "remark": "Job failed as encountered a Test level failure",
+            "debug": false,
+            "created_at": "2026-05-10T09:26:24Z",
+            "update_at": "2026-05-10T09:29:15Z",
+            "start_time": "2026-05-10T09:26:26Z",
+            "end_time": "2026-05-10T09:29:15Z",
+            "group_number": 2,
+            "stages": [
+                {
+                    "id": "bc8b43c0-fbcc-4977-bfaa-5f677a8ab43a",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-05-10T09:26:27Z",
+                    "started_at": "2026-05-10T09:26:27Z",
+                    "updated_at": "2026-05-10T09:26:44Z",
+                    "order": 1,
+                    "task_number": 2
+                },
+                {
+                    "id": "bdc2c1a8-88d1-4216-8d55-5cf9d1a5c090",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-05-10T09:26:45Z",
+                    "started_at": "2026-05-10T09:26:44Z",
+                    "updated_at": "2026-05-10T09:26:46Z",
+                    "order": 2,
+                    "task_number": 2
+                },
+                {
+                    "id": "a4f7a84c-de3d-43bb-947a-1b1204270ec9",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Chrome-Windows] › example.spec.ts:5:7 › Playwright 102 Assignment - TestMu AI Playground › Simple Form Demo Validation",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-05-10T09:26:46Z",
+                    "started_at": "2026-05-10T09:26:47Z",
+                    "updated_at": "2026-05-10T09:27:28Z",
+                    "order": 3,
+                    "task_number": 2
+                },
+                {
+                    "id": "099e869f-35d4-420b-8755-39fd2775614c",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Chrome-Windows] › example.spec.ts:55:7 › Playwright 102 Assignment - TestMu AI Playground › Form Validation and Submit",
+                    "iteration": 0,
+                    "link": "command.2.0.log",
+                    "created_at": "2026-05-10T09:26:46Z",
+                    "started_at": "2026-05-10T09:27:28Z",
+                    "updated_at": "2026-05-10T09:28:03Z",
+                    "order": 4,
+                    "task_number": 2
+                },
+                {
+                    "id": "6e096d63-6578-43b1-a7be-e51a55d1038f",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "[Firefox-Linux] › example.spec.ts:26:7 › Playwright 102 Assignment - TestMu AI Playground › Drag \u0026 Drop Sliders",
+                    "iteration": 0,
+                    "link": "command.3.0.log",
+                    "created_at": "2026-05-10T09:26:46Z",
+                    "started_at": "2026-05-10T09:28:03Z",
+                    "updated_at": "2026-05-10T09:28:39Z",
+                    "order": 5,
+                    "task_number": 2
+                },
+                {
+                    "id": "6a1f9741-b174-4314-a384-cd5b1d39022f",
+                    "type": "scenario",
+                    "status": "failed",
+                    "name": "Total: 6 tests in 1 file",
+                    "iteration": 0,
+                    "link": "command.4.0.log",
+                    "created_at": "2026-05-10T09:26:46Z",
+                    "started_at": "2026-05-10T09:28:39Z",
+                    "updated_at": "2026-05-10T09:29:15Z",
+                    "order": 6,
+                    "task_number": 2
+                }
+            ]
+        }
+    ],
+    "test_ids": null
+}

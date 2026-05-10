@@ -1,0 +1,27 @@
+version: "0.1"
+
+runson: linux
+autosplit: true
+concurrency: 2
+
+pre:
+  - npm install
+  - npx playwright install
+
+env:
+  BASE_URL: "https://www.testmuai.com/selenium-playground"
+
+testDiscovery:
+  type: raw
+  mode: dynamic
+  command: npx playwright test --list
+
+testRunnerCommand: npx playwright test
+
+artifacts:
+  download:
+    when: always
+    paths:
+      - playwright-report/
+      - test-results/
+      - jsonReport/
