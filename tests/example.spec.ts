@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Playwright 102 Assignment - TestMu AI Playground', async() => {
 
+  // Test Scenario 1
   test('Simple Form Demo Validation', async ({ page, baseURL }) => {
     // 1. Open TestMu AI Selenium Playground
     await page.goto(`${baseURL}`);
@@ -22,7 +23,7 @@ test.describe('Playwright 102 Assignment - TestMu AI Playground', async() => {
     await expect(page.locator('#message')).toHaveText(message);
   });
 
-
+// Test Scenario 2
   test('Drag & Drop Sliders', async ({ page, baseURL }) => {
     // 1. Open playground and click Drag Drop Sliders
     await page.goto(`${baseURL}`);
@@ -52,6 +53,7 @@ test.describe('Playwright 102 Assignment - TestMu AI Playground', async() => {
   });
 
 
+// Test Scenario 3
   test('Form Validation and Submit', async ({ page, baseURL }) => {
     // 1. Open playground and click Input Form Submit
     await page.goto(`${baseURL}`);
